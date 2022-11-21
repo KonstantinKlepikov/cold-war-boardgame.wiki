@@ -110,9 +110,9 @@ Other limitation:
 
 - [Generate a Dockerfile.render, .render-buildpacks.json, and render.yaml using Render’s Heroku CLI Plugin](https://render.com/docs/migrate-from-heroku#step-1-generate-a-dockerfilerender-and-renderyaml)
 - [Create Resources on Render](https://render.com/docs/migrate-from-heroku#step-2-create-resources-on-render)
-[Configure Environment Variables](https://render.com/docs/migrate-from-heroku#step-3-configure-environment-variables)
-[Copy Data From PostgreSQL](https://render.com/docs/migrate-from-heroku#step-4-copy-data-from-postgresql)
-[Update DNS Configuration](https://render.com/docs/migrate-from-heroku#step-5-update-dns-configuration)
+- [Configure Environment Variables](https://render.com/docs/migrate-from-heroku#step-3-configure-environment-variables)
+- [Copy Data From PostgreSQL](https://render.com/docs/migrate-from-heroku#step-4-copy-data-from-postgresql)
+- [Update DNS Configuration](https://render.com/docs/migrate-from-heroku#step-5-update-dns-configuration)
 
 ### [github integrations](https://render.com/docs/github)
 
