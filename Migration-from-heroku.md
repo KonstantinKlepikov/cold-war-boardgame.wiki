@@ -42,7 +42,7 @@ India | 30 GB per month free | $0.12 per GB
 - how musch resources needed
 - understanding deployment (no needed stage because we have only one db) from github with action
 - install fly cli and create resources
-- add config files for start resources
+- add config files for deploy and start services on flyio
 - add actions to git workflow
 - test deploy
 - deploy and shootdown heroku
