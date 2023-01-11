@@ -1,2 +1,3 @@
 - [stoplight prototype](https://testoftest.stoplight.io/studio/test)
 - [gsheet prototype](https://docs.google.com/spreadsheets/d/11DO68q3wvz9xSpzSztOpH-l9_IW8msDChRC_HjzcLVU/edit#gid=565676868)
+- [rules](https://drive.google.com/file/d/1HcI1pBnfL_FSe8OcoqiJXAX5BRsB1IjV/view?usp=sharing)
